@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
+1. So the architecture has the parts - a chat page, a server, a gemini_client and also metadata. It also has agents and tools included too. They are required for a smooth running of the website FinnacleDesk.
 2.
 3.
-4.
-5.
+4. When the model's API limits or fails you, the AI calls three times before showing the apology message. It also checks for each error encountered, including the wifi error (it makes sure that the website is working on wifi only).
+5. The data that goes in the model is made up, no real data is going. The keys are kept in env only and don't show up when a question is asked. We run test cases.
 6.
-7.
-8.
+7. One answer costed 92 tokens and it is a few seconds slow.
+8. I built all the things mentioned in module 1.
