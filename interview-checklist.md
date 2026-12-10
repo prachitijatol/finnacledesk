@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1. So the architecture has the parts - a chat page, a server, a gemini_client and also metadata. It also has agents and tools included too. They are required for a smooth running of the website FinnacleDesk.
+1. So the architecture has the parts - a chat page, a server, a gemini_client and also metadata. It also has agents and tools included too. They are required for a smooth running of the website FinnacleDesk. It also has a tool.
 2. I know the AI's answer is correct as it is following the company's handbook and not telling the answer based on its own AI, meaning I used the concept of RAG to ensure correct answers are being told. 
-3.
+3. The agent is not allowed to take an input in the tool, it is not allowed to name the employee. Whoever is asking the question, it should come from the request's _meta (which is under the @mcp.tool() decorator, as the function), and it is also not allowed to decide the claim on its own. It is enforced by the mcp decorator.
 4. When the model's API limits or fails you, the AI calls three times before showing the apology message. It also checks for each error encountered, including the wifi error (it makes sure that the website is working on wifi only).
-5. The data that goes in the model is made up, no real data is going. The keys are kept in env only and don't show up when a question is asked. We run test cases.
+5. The data that goes in the model is made up, no real data is going. The keys are kept in env only and don't show up when a question is asked. We run test cases. The tool has no input, the model can not name an employee.
 6. The handbook search depends on the vector similarity algorithm, with the top-k approach. The rule id check uses the set of ids the search returns.
 7. One answer costed 92 tokens and it is a few seconds slow.
 8. I built all the things mentioned in module 1. I built all the things mentioned in module 2 checklist.
