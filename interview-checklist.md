@@ -35,7 +35,7 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1. So the architecture has the parts - a chat page, a server, a gemini_client and also metadata. It also has agents and tools included too. They are required for a smooth running of the website FinnacleDesk. It also has a tool. There's an agent loop which has the AI model, the knowledge (handbook), and the tools.
+1. So the architecture has the parts - a chat page, a server, a gemini_client and also metadata. It also has agents and tools included too. They are required for a smooth running of the website FinnacleDesk. It also has a tool. There's an agent loop which has the AI model, the knowledge (handbook), and the tools. The architecture also includes eval checks and CI.
  
 2. I know the AI's answer is correct as it is following the company's handbook and not telling the answer based on its own AI, meaning I used the concept of RAG to ensure correct answers are being told. 
 
@@ -53,5 +53,6 @@ The life of the claim is a state machine, meaning it waits then either gets appr
 The agent is using graph as its data structure, with a model node, a tool node and an edge which checks the limits. The guard uses a pattern match on staff IDs before any AI call as its algorithm.
 
 7. One answer costed 92 tokens and it is a few seconds slow.
+The cost for eval checks was of 16 AI calls, 16752 input and 1598 outputs tokens. The latency median is 3.73s per case.
 
-8. I built all the things mentioned in module 1. I built all the things mentioned in module 2 checklist. I built all the things in the module 3a and module 3b. I built all the checks mentioned in module 4, made the claims. I followed all the checks mentioned in module 5 and implemented them.
+8. I built all the things mentioned in module 1. I built all the things mentioned in module 2 checklist. I built all the things in the module 3a and module 3b. I built all the checks mentioned in module 4, made the claims. I followed all the checks mentioned in module 5 and implemented them. I followed the guide for module 6 and did eval checks.
